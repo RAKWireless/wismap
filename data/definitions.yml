@@ -1,3 +1,75 @@
+rak11162:
+  category: core
+  description: RAK11162 STM32WLE5 LoRaWAN with ESP32-C2 WiFi/BLE
+  documentation: https://docs.rakwireless.com/product-categories/wisblock/rak11162/overview/
+  images:
+  - https://images.docs.rakwireless.com/wisblock/rak11162/rak11162.png
+  mapping:
+    1: VBAT_1 (NC)
+    2: VBAT_2 (NC)
+    3: GND
+    4: GND
+    5: 3V3
+    6: 3V3
+    7: USB+
+    8: USB-
+    9: VBUS (NC)
+    10: ESP_GPIO3
+    11: ESP_GPIO5
+    12: ESP_GPIO10
+    13: RESET
+    14: PA10
+    15: PA1
+    16: ESP_GPIO4
+    17: 3V3
+    18: 3V3
+    19: I2C_SDA
+    20: I2C_SCL
+    21: PB3
+    22: PB4
+    23: BOOT0
+    24: ESP_GPIO1
+    25: SPI_NSS
+    26: SPI_CLK
+    27: SPI_MISO
+    28: SPI_MOSI
+    29: PB5
+    30: PA8
+    31: PB12
+    32: PB2
+    33: ESP_Debug_UART_TX
+    34: ESP_Debug_UART_RX
+    35: ESP_GPIO0
+    36: ESP_GPIO18
+    37: PA15
+    38: PA9
+    39: GND
+    40: GND
+  mcu: STMicroelectronics STM32WLE5
+  notes:
+  - No UART reaches the WisBlock slots. The STM32WLE5 has two UARTs, and they serve USB and the ESP32-C2 link. Modules that need a UART do not work with this core.
+  - Only one I2C bus reaches the slots (pins 19/20). Pins 35/36, the second WisBlock I2C bus on other cores, carry ESP32-C2 GPIO0/GPIO18 here.
+  - Pins 10, 11, 12, 16, 24, 33-36 belong to the ESP32-C2 co-processor, not the STM32WLE5. Pins 33/34 are its debug UART.
+  - The STM32WLE5 drives the ESP32-C2 over UART (PA2/PA3) with AT commands, and enables it with PA0.
+  - Runs RUI3 by default. RAK documents it with the RAK19007 base board.
+  power_pins:
+    3V3_S_control: PA8
+  schematics:
+  - https://images.docs.rakwireless.com/wisblock/rak11162/datasheet/rak11162-connector-schematic.png
+  - https://images.docs.rakwireless.com/wisblock/rak11162/datasheet/rak11162-module-schematic.png
+  - https://images.docs.rakwireless.com/wisblock/rak11162/datasheet/rak11162-programming-schematic.png
+  - https://images.docs.rakwireless.com/wisblock/rak11162/datasheet/rak11162-usb-schematic.png
+  tags:
+  - lorawan
+  - lora
+  - wifi
+  - ble
+  - stm32
+  - esp32
+  - microcontroller
+  - spi
+  - i2c
+  type: WisCore
 rak11200:
   category: core
   description: RAK11200 ESP32 WiFi Module
@@ -285,7 +357,7 @@ rak12004:
 rak12005:
   category: sensor
   chip: Microchip MCP606
-  description: RAK12005 Rain Sensor Module
+  description: RAK12005+RAK12030 Rain Sensor
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak12005/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12005/rak12005.png
@@ -299,6 +371,7 @@ rak12005:
     40: GND
   notes:
   - Switch between 3V3 and 3V3_S swapping resistors in R1 and R2
+  - Sold together with RAK12030, the 25 x 35 mm water detect panel. The panel connects by cable to this module's J2 connector. It has no WisBlock pins of its own, so it is not a separate module here.
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12005/datasheet/rak12005-schematic.png
   tags:
