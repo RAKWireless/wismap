@@ -4,6 +4,28 @@ Changelog
 All notable changes to this project will be documented in this file.
 
 
+## 0.7.2 — 2026-11-27
+
+A catalog sync adds the RAK11162 core, and `make` works again on machines without
+virtualenv.
+
+### Fixed
+
+* **The Makefile no longer aborts every target when `virtualenv` is not on `PATH`.**
+  The check was a make conditional, which make evaluates while it reads the Makefile,
+  so it failed every target, including the ones that never touch `.venv`. That meant
+  every CI runner. The check now runs as a shell test inside the `.venv` recipe, so
+  only targets that need the virtualenv require it.
+
+### Changed
+
+* **Catalog synced from wisblock-data** (`df3b0ef`):
+  * New core: RAK11162 (STM32WLE5 LoRaWAN with ESP32-C2 WiFi/BLE).
+  * RAK12005 is now described as `RAK12005+RAK12030 Rain Sensor`, with a note that the
+    RAK12030 water detect panel is sold with it. The panel connects by cable to J2 and
+    has no WisBlock pins, so it is not listed as a separate module.
+
+
 ## 0.7.1 — 2026-09-30
 
 A malformed pin role in the catalog no longer takes the combine path down with it.
