@@ -1,7 +1,7 @@
 import { useState, useEffect, useMemo } from 'react'
 import { fetchAllItems } from '../api'
 
-const TYPES = ['All', 'WisBase', 'WisCore', 'WisIO', 'WisSensor', 'WisPower', 'WisModule', 'Accessories']
+const TYPES = ['All', 'WisBase', 'WisCore', 'WisIO', 'WisSensor', 'WisPower', 'WisDisplay', 'WisModule', 'Accessories']
 
 export default function ModuleList({ onSelect, typeFilter, onTypeFilterChange, search, onSearchChange }) {
   const [items, setItems] = useState([])

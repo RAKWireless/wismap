@@ -22,7 +22,7 @@ info:
       `WB_*` alias is exposed alongside in
       `resolved.slots[*].pins[*].wisblock_pin`.
     - **Module taxonomy** exposes both `type` (WisMAP physical class:
-      `WisCore | WisIO | WisSensor | WisPower | WisModule | Accessories`)
+      `WisCore | WisIO | WisSensor | WisPower | WisDisplay | WisModule | Accessories`)
       and `category` (functional:
       `sensor | io | display | communication | storage | power | core | base`).
     - **Module / Core / Base IDs** are uppercase in responses (`RAK1901`);
@@ -73,7 +73,7 @@ tags:
   - name: Bases
     description: WisBlock Base boards — the host PCB that exposes slots.
   - name: Modules
-    description: WisIO / WisSensor / WisModule / WisPower / Accessories.
+    description: WisIO / WisSensor / WisDisplay / WisModule / WisPower / Accessories.
   - name: Validation
     description: |
       Given a `{core, base, slots[]}` proposal, return either a clean
@@ -244,8 +244,8 @@ paths:
       summary: List modules
       tags: [Modules]
       description: |
-        WisIO, WisSensor, WisModule, WisPower, and Accessories. Cores and
-        Bases have their own endpoints.
+        WisIO, WisSensor, WisDisplay, WisModule, WisPower, and Accessories.
+        Cores and Bases have their own endpoints.
       parameters:
         - $ref: "#/components/parameters/Type"
         - $ref: "#/components/parameters/Category"
@@ -605,7 +605,7 @@ components:
       description: Filter by WisMAP physical class.
       schema:
         type: string
-        enum: [WisIO, WisSensor, WisModule, WisPower, Accessories]
+        enum: [WisIO, WisSensor, WisDisplay, WisModule, WisPower, Accessories]
     Category:
       name: category
       in: query
@@ -926,7 +926,7 @@ components:
             (e.g. `Sensirion SHTC3`). Many modules are not yet populated.
         type:
           type: string
-          enum: [WisIO, WisSensor, WisModule, WisPower, Accessories]
+          enum: [WisIO, WisSensor, WisDisplay, WisModule, WisPower, Accessories]
         category:
           type: [string, "null"]
           enum: [sensor, io, display, communication, storage, power, null]

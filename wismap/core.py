@@ -307,7 +307,7 @@ def _function_mapping(definitions, config, mapping_name, slot_module, slots):
                 # below, and the catalogue's copy is what GET /bases/{id} serves.
                 naming = definitions[module].get('naming') or {}
                 slot_mapping[slot] = {k: _pin_role(v) for k, v in naming.items()}
-            elif definitions[module]['type'] in ['WisCore', 'WisIO', 'WisSensor', 'WisPower']:
+            elif definitions[module]['type'] in ['WisCore', 'WisIO', 'WisSensor', 'WisPower', 'WisDisplay']:
                 slot_mapping[slot] = _combine_pins(slots[slot], definitions[module].get('mapping') or {})
             addr = _normalize_i2c_address(definitions[module].get('i2c_address', None))
             slot_mapping[slot]['I2C_ADDR'] = ', '.join(addr) if addr else ""
@@ -629,11 +629,12 @@ def combine(definitions, config, base_id, slot_assignments, rules=None):
 # =============================================================================
 
 # Module types exposed via /api/v1/modules. Cores have their own endpoint;
-# Bases have their own. WisModule covers externally-connected modules (OLED,
-# joysticks, keypads) that don't slot in the standard way but are still part of
-# the catalog. Accessories (cables) are included so the frontend can show the
+# Bases have their own. WisDisplay is the OLED, which goes on a base's 4-pin I2C
+# header. WisModule covers modules that go on another module (joysticks,
+# keypads) and so don't slot in the standard way but are still part of the
+# catalog. Accessories (cables) are included so the frontend can show the
 # complete catalog from this single endpoint.
-_MODULE_LISTING_TYPES = {'WisIO', 'WisSensor', 'WisPower', 'WisModule', 'Accessories'}
+_MODULE_LISTING_TYPES = {'WisIO', 'WisSensor', 'WisPower', 'WisDisplay', 'WisModule', 'Accessories'}
 
 # Roles ignored when deriving signals / interfaces (power, ground, USB, NC, etc.).
 _STRUCTURAL_ROLES = {
