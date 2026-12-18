@@ -4,6 +4,47 @@ Changelog
 All notable changes to this project will be documented in this file.
 
 
+## 0.7.3 — 2026-12-18
+
+The RAK1921 OLED can now be placed on a base: bases gain their 4-pin I2C header as a
+slot, and the OLED gets a module type of its own to go there. Two catalog syncs bring
+that slot along with a batch of pin and note fixes.
+
+### Added
+
+* **`WisDisplay` module type.** The RAK1921 OLED moves from `WisModule` to `WisDisplay`
+  and now has a 4-pin mapping, so its pins are checked like any other slotted module.
+  `/api/v1/modules` lists it, the `type` filter and the `Module.type` enum accept
+  `WisDisplay`, and the web UI has a WisDisplay filter. A consumer that validates
+  `type` against the old enum must add the new value.
+* **`HEADER_I2C` slot** ("I2C Header", VDD / GND / I2C1_SCL / I2C1_SDA, accepts
+  `WisDisplay`) on RAK19001, RAK19003, RAK19007, RAK19009, RAK19010, RAK19011,
+  RAK5005-O and RAK6421. Header VDD is 3V3. RAK19007, RAK19009, RAK19010 and RAK19011
+  note that the header ships without pins.
+
+### Changed
+
+* **Catalog synced from wisblock-data** (`aba09bd`, then `a9d7ba1`):
+  * RAK11310: pins 25/26 corrected to GPIO17/GPIO18 (were GPIO13/GPIO10).
+  * RAK3312: LoRa chip corrected to SX1262, and pins 33/34 swapped to GPIO43/GPIO44.
+  * RAK19012, RAK19013, RAK19016: CHRG removed from pin 38, because the charger's
+    status line does not reach the core. A note explains why.
+  * RAK19001, RAK19007: pin 9 of the IO slots is VIN.
+  * RAK14007: IO6 (pin 38) removed.
+  * RAK18041 is now a WisModule (it goes on RAK18040), not a WisIO.
+  * I2C address added to RAK13102 (0x17), and removed from RAK12028 and the
+    RAK14009/14010/14011 keypads (the keypads also lose their chip field).
+  * Requires/Supports notes reworded or added across RAK12028, RAK12031, RAK12035,
+    RAK13800, RAK14004, RAK14007 and RAK18040.
+  * Every entry gains `lifecycle` (`released`, or `eol` for RAK12034, RAK12500,
+    RAK1910, RAK2305 and RAK5005-O). Most also gain `store` (store page) and
+    `variants` (band or option, with product ID). The API does not serve these fields
+    yet.
+* **Validate fixtures regenerated** for the new slot: every pin row gains an empty
+  `HEADER_I2C` column, the slot list gains "I2C Header", and the fixtures built on
+  RAK19007 pick up its header note. The solve fixtures are unchanged.
+
+
 ## 0.7.2 — 2026-11-27
 
 A catalog sync adds the RAK11162 core, and `make` works again on machines without
