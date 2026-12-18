@@ -919,7 +919,6 @@ rak12028:
   category: sensor
   description: RAK12028 T-Beam-Fork Connector Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak12028/overview/
-  i2c_address: '0x68'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12028/rak12028.png
   mapping:
@@ -936,7 +935,7 @@ rak12028:
     18: I2C_SCL
     23: GND
   notes:
-  - This is the connector module for RAK12031
+  - Requires RAK12031 T-Beam-Fork Sensor
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12028/datasheet/rak12028-schematic.png
   tags:
@@ -991,7 +990,7 @@ rak12031:
     15: SIGNAL_PIN (NC)
     23: GND
   notes:
-  - This module requires RAK12028 connector or a RAK19005 Sensor Extension Cable
+  - Requires RAK12028 T-Beam-Fork Connector Module or RAK19005 Sensor Extension Cable
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12031/datasheet/rak12031-connectors.png
   - https://images.docs.rakwireless.com/wisblock/rak12031/datasheet/ee-sx1041.png
@@ -1098,7 +1097,7 @@ rak12035:
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12035/rak12035.png
   notes:
-  - This module requires RAK12023 Soil Moisture Sensor Connector
+  - Requires RAK12023 Soil Moisture Sensor Connector or RAK14007 Interface Module
   - I2C address is programable via I2C
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12035/datasheet/rak12035-schematic.png
@@ -1712,6 +1711,7 @@ rak13102:
   chip: Blues.IO NoteCard NOTE-NBGL-500
   description: RAK13102 Blues Notecarrier Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13102/overview/
+  i2c_address: '0x17'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13102/rak13102.png
   mapping:
@@ -1891,6 +1891,7 @@ rak13800:
     39: GND
     40: GND
   notes:
+  - Supports RAK19018
   - Change CS line swapping resistors R18 and R19
   - Change RSTn line swapping resistors R20 and R21
   schematics:
@@ -2071,6 +2072,8 @@ rak14004:
     38: INT
     39: GND
     40: GND
+  notes:
+  - Requires RAK14009 3x3 Keypad Module, RAK14010 3x4 Keypad Module or RAK14011 4x4 Keypad Module
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak14004/datasheet/u1-mcu.png
   - https://images.docs.rakwireless.com/wisblock/rak14004/datasheet/i2c-pup.png
@@ -2131,11 +2134,10 @@ rak14007:
     31: IO3
     32: IO4
     37: IO5
-    38: IO6
     39: GND
     40: GND
   notes:
-  - Supports RAK12017, RAK12004, RAK12009, RAK12035 and RAK14013
+  - Requires RAK12004 MQ2 Gas Sensor Module, RAK12009 Alcohol Gas Sensor Module, RAK12017 IR Detection Module, RAK12035 Soil Moisture Sensor or RAK14013 Joystick Module
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak14007/datasheet/rak14007_schematic_diagram.png
   tags:
@@ -2172,10 +2174,8 @@ rak14008:
   type: WisIO
 rak14009:
   category: io
-  chip: ATmega328PB
   description: RAK14009 3x3 Keypad Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak14009/overview/
-  i2c_address: '0x5F'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14009/rak14009.png
   notes:
@@ -2189,10 +2189,8 @@ rak14009:
   type: WisModule
 rak14010:
   category: io
-  chip: ATmega328PB
   description: RAK14010 3x4 Keypad Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak14010/overview/
-  i2c_address: '0x5F'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14010/rak14010.png
   notes:
@@ -2206,10 +2204,8 @@ rak14010:
   type: WisModule
 rak14011:
   category: io
-  chip: ATmega328PB
   description: RAK14011 4x4 Keypad Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak14011/overview/
-  i2c_address: '0x5F'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14011/rak14011.png
   notes:
@@ -2877,6 +2873,7 @@ rak18040:
     39: GND
     40: GND
   notes:
+  - Supports RAK18041
   - Change from 3V3_S to 3V3 by swapping resistors R1 and R2
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak18040/datasheet/rak18040_wisblock_interposer_amp_mic_ldo.png
@@ -2902,7 +2899,7 @@ rak18041:
   - microphone
   - audio
   - analog
-  type: WisIO
+  type: WisModule
 rak18060:
   category: io
   chip: TI TAS2560
@@ -3057,8 +3054,11 @@ rak19001:
   - https://images.docs.rakwireless.com/wisblock/rak19001/datasheet/schematic3.png
   slots:
     CORE: null
-    IO_A: null
-    IO_B: null
+    HEADER_I2C: null
+    IO_A:
+      9: VIN
+    IO_B:
+      9: VIN
     SENSOR_A:
       double: true
       double_blocks: SENSOR_B
@@ -3135,6 +3135,7 @@ rak19003:
   - https://images.docs.rakwireless.com/wisblock/rak19003/datasheet/rak19003-schematic-connectors-diagram.png
   slots:
     CORE: null
+    HEADER_I2C: null
     SENSOR_C:
       double: true
       layer: bottom
@@ -3222,12 +3223,16 @@ rak19007:
     VBAT: VBAT
     VDD: VDD
     VIN: VIN
+  notes:
+  - The I2C header (J12) comes without pins. To use it, solder a pin header or the display itself
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19007/datasheet/power-schematic.png
   - https://images.docs.rakwireless.com/wisblock/rak19007/datasheet/slots-schematic.png
   slots:
     CORE: null
-    IO_A: null
+    HEADER_I2C: null
+    IO_A:
+      9: VIN
     SENSOR_A:
       double: true
       double_blocks: SENSOR_B
@@ -3276,10 +3281,13 @@ rak19009:
     UART0_RX: RXD0
     UART0_TX: TXD0
     VDD: VDD
+  notes:
+  - The I2C header (J4) comes without pins. To use it, solder a pin header or the display itself
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19009/datasheet/rak19009-schematic.png
   slots:
     CORE: null
+    HEADER_I2C: null
     POWER: null
     SENSOR_A:
       double: true
@@ -3346,10 +3354,13 @@ rak19010:
     UART0_TX: TXD0
     VBAT: VBAT
     VDD: VDD
+  notes:
+  - The I2C header (J12) comes without pins. To use it, solder a pin header or the display itself
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19010/datasheet/schematic.svg
   slots:
     CORE: null
+    HEADER_I2C: null
     IO_A: null
     POWER: null
     SENSOR_A:
@@ -3410,12 +3421,14 @@ rak19011:
     VBUS: VBUS
     VDD: VDD
   notes:
+  - The I2C header (J21) comes without pins. To use it, solder a pin header or the display itself
   - AIN0 is connected to battery (ADC_VBAT)
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19011/datasheet/schematic1.png
   - https://images.docs.rakwireless.com/wisblock/rak19011/datasheet/schematic2.png
   slots:
     CORE: null
+    HEADER_I2C: null
     IO_A: null
     IO_B: null
     POWER: null
@@ -3459,9 +3472,10 @@ rak19012:
     14: LED1
     15: LED2
     21: ADC_VBAT
-    38: CHRG
     39: GND
     40: GND
+  notes:
+  - The charger's status line (CHRG) does not reach the core. RAK's datasheet lists it on pin 38 (IO6), but that pin stayed unconnected on a board measured while it charged. Only the red LED shows the charge status.
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19012/datasheet/rak19012-schematic.png
   tags:
@@ -3489,9 +3503,10 @@ rak19013:
     14: LED1
     15: LED2
     21: ADC_VBAT
-    38: CHRG
     39: GND
     40: GND
+  notes:
+  - The charger's status line (CHRG) is treated as not connected to the core, as on the RAK19012. RAK's datasheet and schematic show it on pin 38 (IO6), but that was not measured on this board. Only the red LED shows the charge status.
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19013/datasheet/rak19013-schematic.png
   tags:
@@ -3571,9 +3586,10 @@ rak19016:
     14: LED1
     15: LED2
     21: ADC_VBAT
-    38: CHRG
     39: GND
     40: GND
+  notes:
+  - The charger's status line (CHRG) does not reach the core. RAK's datasheet lists it on pin 38 (IO6), but the schematic marks the link to that pin (R10) as not fitted. Only the red LED shows the charge status.
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19016/datasheet/rak19016-schematic.jpg
   tags:
@@ -3834,11 +3850,16 @@ rak1921:
   i2c_address: '0x3C'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak1921/rak1921.png
+  mapping:
+    1: VDD
+    2: GND
+    3: I2C_SCL
+    4: I2C_SDA
   tags:
   - display
   - oled
   - i2c
-  type: WisModule
+  type: WisDisplay
 rak2305:
   category: communication
   chip: Espressif ESP32-WROVER
@@ -3886,7 +3907,7 @@ rak3312:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak3312/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak3312/rak3312.png
-  lora_chip: Semtech LR1121
+  lora_chip: Semtech SX1262
   mapping:
     1: VBAT_1
     2: VBAT_2
@@ -3920,8 +3941,8 @@ rak3312:
     30: GPIO14
     31: GPIO41
     32: GPIO42
-    33: GPIO44
-    34: GPIO43
+    33: GPIO43
+    34: GPIO44
     35: GPIO17
     36: GPIO18
     37: GPIO38
@@ -4155,6 +4176,7 @@ rak5005-o:
   - https://images.docs.rakwireless.com/wisblock/rak5005-o/datasheet/17.schematic2.png
   slots:
     CORE: null
+    HEADER_I2C: null
     IO_A: null
     SENSOR_A:
       double: true
@@ -4403,6 +4425,8 @@ rak6421:
   - https://images.docs.rakwireless.com/wishat/rak6421/datasheet/rak6421-schematic-1.png
   - https://images.docs.rakwireless.com/wishat/rak6421/datasheet/rak6421-schematic-2.png
   slots:
+    HEADER_I2C:
+      1: 3V3
     IO_A:
       6: 3V3
       7: NC
