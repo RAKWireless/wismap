@@ -4,6 +4,7 @@ rak11162:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak11162/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak11162/rak11162.png
+  lifecycle: released
   mapping:
     1: VBAT_1 (NC)
     2: VBAT_2 (NC)
@@ -59,6 +60,7 @@ rak11162:
   - https://images.docs.rakwireless.com/wisblock/rak11162/datasheet/rak11162-module-schematic.png
   - https://images.docs.rakwireless.com/wisblock/rak11162/datasheet/rak11162-programming-schematic.png
   - https://images.docs.rakwireless.com/wisblock/rak11162/datasheet/rak11162-usb-schematic.png
+  store: https://store.rakwireless.com/products/rak11162-stm32wle5-lorawan-wifi-ble-module
   tags:
   - lorawan
   - lora
@@ -70,12 +72,18 @@ rak11162:
   - spi
   - i2c
   type: WisCore
+  variants:
+  - band: 800MHz
+    pid: '115232'
+  - band: 900MHz
+    pid: '116207'
 rak11200:
   category: core
   description: RAK11200 ESP32 WiFi Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak11200/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak11200/rak11200.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -117,6 +125,7 @@ rak11200:
     3V3_S_control: IO27
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak11200/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/wiscore-esp32-module-rak11200
   tags:
   - wifi
   - esp32
@@ -125,12 +134,18 @@ rak11200:
   - i2c
   - uart
   type: WisCore
+  variants:
+  - option: Arduino
+    pid: '110023'
+  - option: Voice Processing
+    pid: '110110'
 rak11310:
   category: core
   description: RAK11310 RP4020 LoRaWAN
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak11310/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak11310/rak11310.png
+  lifecycle: released
   lora_chip: Semtech SX1262
   mapping:
     3: GND
@@ -151,8 +166,8 @@ rak11310:
     21: ADC0
     22: ADC1
     23: BOOT
-    25: GPIO13
-    26: GPIO10
+    25: GPIO17
+    26: GPIO18
     27: GPIO16
     28: GPIO19
     29: GPIO6
@@ -172,6 +187,7 @@ rak11310:
     3V3_S_control: GPIO22
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak11310/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/rak11310-wisblock-lpwan-module
   tags:
   - lorawan
   - lora
@@ -181,12 +197,28 @@ rak11310:
   - i2c
   - uart
   type: WisCore
+  variants:
+  - band: RU864
+    pid: '113000'
+  - band: IN865
+    pid: '114003'
+  - band: EU868
+    pid: '115004'
+  - band: US915
+    pid: '116003'
+  - band: AU915
+    pid: '117003'
+  - band: KR920
+    pid: '118003'
+  - band: AS923
+    pid: '119003'
 rak11722:
   category: core
   description: RAK11722 Ambiq Apollo3 LoRaWAN
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak11722/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak11722/rak11722.png
+  lifecycle: released
   lora_chip: Semtech SX1262
   mapping:
     3: GND
@@ -229,6 +261,7 @@ rak11722:
     3V3_S_control: GPIO4
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak11722/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/ambiq-apollo3-core-module-for-lorawan-rak11722
   tags:
   - lorawan
   - lora
@@ -237,6 +270,21 @@ rak11722:
   - i2c
   - uart
   type: WisCore
+  variants:
+  - band: RU864
+    pid: '113033'
+  - band: IN865
+    pid: '114035'
+  - band: EU868
+    pid: '115036'
+  - band: US915
+    pid: '116036'
+  - band: AU915
+    pid: '117035'
+  - band: KR920
+    pid: '118035'
+  - band: AS923
+    pid: '119035'
 rak12001:
   category: io
   chip: GROW R307
@@ -245,6 +293,7 @@ rak12001:
   double: true
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12001/rak12001.png
+  lifecycle: released
   mapping:
     1: UART_TX
     2: GND
@@ -261,12 +310,15 @@ rak12001:
   - The 5V line in the sensor connector uses 3V3_S via R8 using a step up, alternatively can use 3V3_S via R9
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12001/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/rak12001-fingerprint-module
   tags:
   - fingerprint
   - biometric
   - security
   - uart
   type: WisSensor
+  variants:
+  - pid: '110070'
 rak12002:
   category: sensor
   chip: Micro Crystal RV-3028
@@ -275,6 +327,7 @@ rak12002:
   i2c_address: '0x52'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12002/rak12002.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -290,12 +343,15 @@ rak12002:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12002/datasheet/schematic_diagram.png
+  store: https://store.rakwireless.com/products/rtc-module-rak12002
   tags:
   - rtc
   - clock
   - timing
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100032'
 rak12003:
   category: sensor
   chip: Melexis MLX90632
@@ -304,6 +360,7 @@ rak12003:
   i2c_address: '0x3A'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12003/rak12003.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -315,12 +372,15 @@ rak12003:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12003/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/infrared-temperature-sensor-rak12003
   tags:
   - temperature
   - infrared
   - ir
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100015'
 rak12004:
   category: sensor
   chip: Winsen MQ-2
@@ -329,6 +389,7 @@ rak12004:
   i2c_address: '0x51'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12004/rak12004.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -348,12 +409,15 @@ rak12004:
   - https://images.docs.rakwireless.com/wisblock/rak12004/datasheet/i2c-address.png
   - https://images.docs.rakwireless.com/wisblock/rak12004/datasheet/j2-connector.png
   - https://images.docs.rakwireless.com/wisblock/rak12004/datasheet/wisconnector.png
+  store: https://store.rakwireless.com/products/mq2-gas-sensor-module-rak12004
   tags:
   - gas
   - smoke
   - lpg
   - analog
   type: WisIO
+  variants:
+  - pid: '110036'
 rak12005:
   category: sensor
   chip: Microchip MCP606
@@ -361,6 +425,7 @@ rak12005:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak12005/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12005/rak12005.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -374,11 +439,14 @@ rak12005:
   - Sold together with RAK12030, the 25 x 35 mm water detect panel. The panel connects by cable to this module's J2 connector. It has no WisBlock pins of its own, so it is not a separate module here.
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12005/datasheet/rak12005-schematic.png
+  store: https://store.rakwireless.com/products/rain-sensor-rak12005-module-and-rak12030-sensor
   tags:
   - rain
   - weather
   - analog
   type: WisIO
+  variants:
+  - pid: '110033'
 rak12006:
   category: sensor
   chip: Senba Sensing Technology Co., Ltd AM312
@@ -386,6 +454,7 @@ rak12006:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak12006/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12006/rak12006.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -398,12 +467,15 @@ rak12006:
   - Switch between 3V3 and 3V3_S swapping resistors in R1 and R2
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12006/datasheet/rak12006-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-pir-module-rak12006
   tags:
   - pir
   - motion
   - presence
   - gpio
   type: WisIO
+  variants:
+  - pid: '100041'
 rak12007:
   category: sensor
   chip: angoSense CS100
@@ -411,6 +483,7 @@ rak12007:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak12007/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12007/rak12007.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -426,11 +499,14 @@ rak12007:
   - Switch between 3V3 and 3V3_S swapping resistors in R1 and R2
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12007/datasheet/connector-schematic.png
+  store: https://store.rakwireless.com/products/ultrasonic-sensor-module-rak12007
   tags:
   - ultrasonic
   - distance
   - gpio
   type: WisIO
+  variants:
+  - pid: '100042'
 rak12008:
   category: sensor
   chip: Sensirion STC31
@@ -439,6 +515,7 @@ rak12008:
   i2c_address: '0x2C'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12008/rak12008.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -452,6 +529,7 @@ rak12008:
   - I2C address can be changed changing the resistor at R7
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12008/datasheet/rak12008-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-co2-sensor-rak12008
   tags:
   - co2
   - gas
@@ -459,6 +537,8 @@ rak12008:
   - environmental
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100206'
 rak12009:
   category: sensor
   chip: Winsen MQ-3B
@@ -467,6 +547,7 @@ rak12009:
   i2c_address: '0x55'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12009/rak12009.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -481,11 +562,14 @@ rak12009:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12009/datasheet/complete-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-mq3-gas-sensor-rak12009
   tags:
   - gas
   - alcohol
   - analog
   type: WisIO
+  variants:
+  - pid: '110043'
 rak12010:
   category: sensor
   chip: Vishay VEML7700
@@ -494,6 +578,7 @@ rak12010:
   i2c_address: '0x10'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12010/rak12010.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -505,11 +590,14 @@ rak12010:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12010/datasheet/rak12010-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-ambient-light-sensor-rak12010
   tags:
   - light
   - ambient-light
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100044'
 rak12011:
   category: sensor
   chip: STMicroelectronics LPS33HW
@@ -518,6 +606,7 @@ rak12011:
   i2c_address: '0x57'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12011/rak12011.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -531,6 +620,7 @@ rak12011:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12011/datasheet/rak12011-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-barometer-wt-sensor-rak12011
   tags:
   - pressure
   - barometer
@@ -538,6 +628,8 @@ rak12011:
   - environmental
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100045'
 rak12012:
   category: sensor
   chip: Analog Devices MAX30102
@@ -546,6 +638,7 @@ rak12012:
   i2c_address: '0x57'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12012/rak12012.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -560,12 +653,15 @@ rak12012:
   - https://images.docs.rakwireless.com/wisblock/rak12012/datasheet/voltage_level.png
   - https://images.docs.rakwireless.com/wisblock/rak12012/datasheet/max30102.png
   - https://images.docs.rakwireless.com/wisblock/rak12012/datasheet/wisconnector.png
+  store: https://store.rakwireless.com/products/wisblock-heart-rate-sensor-rak12012
   tags:
   - heart-rate
   - health
   - biometric
   - i2c
   type: WisIO
+  variants:
+  - pid: '100046'
 rak12013:
   category: sensor
   chip: RCWL RCWL-9196
@@ -573,6 +669,7 @@ rak12013:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak12013/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12013/rak12013.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -583,6 +680,7 @@ rak12013:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12013/datasheet/rak12013-schematic.png
+  store: https://store.rakwireless.com/products/rak12013-wisblock-radar-sensor
   tags:
   - radar
   - microwave
@@ -590,6 +688,8 @@ rak12013:
   - motion
   - gpio
   type: WisIO
+  variants:
+  - pid: '100067'
 rak12014:
   category: sensor
   chip: STMicroelectronics VL53L0X
@@ -598,6 +698,7 @@ rak12014:
   i2c_address: '0x52'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12014/rak12014.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -612,12 +713,15 @@ rak12014:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12014/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/rak12014-wisblock-tof-sensor
   tags:
   - distance
   - tof
   - laser
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100053'
 rak12015:
   category: sensor
   chip: ANT-801S
@@ -625,6 +729,7 @@ rak12015:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak12015/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12015/rak12015.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -637,11 +742,14 @@ rak12015:
   - Enable OUT signal populating R5
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12015/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/wisblock-vibration-sensor-rak12015
   tags:
   - vibration
   - piezo
   - analog
   type: WisIO
+  variants:
+  - pid: '100048'
 rak12016:
   category: sensor
   chip: Spectrasymbol FS-L-0095-103-ST
@@ -650,6 +758,7 @@ rak12016:
   i2c_address: '0x54'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12016/rak12016.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -661,11 +770,14 @@ rak12016:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12016/datasheet/rak12016-schematic.png
+  store: https://store.rakwireless.com/products/rak12016-wisblock-flex-sensor
   tags:
   - flex
   - bend
   - analog
   type: WisIO
+  variants:
+  - pid: '110054'
 rak12017:
   category: sensor
   chip: Everlight ITR20001
@@ -673,6 +785,7 @@ rak12017:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak12017/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12017/rak12017.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -683,10 +796,13 @@ rak12017:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12017/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/rak12017-wisblock-ir-sensor
   tags:
   - infrared
   - proximity
   type: WisIO
+  variants:
+  - pid: '110055'
 rak12018:
   category: io
   chip: RAKINDA LV3296
@@ -694,6 +810,7 @@ rak12018:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak12018/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12018/rak12018.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -711,12 +828,15 @@ rak12018:
   - https://images.docs.rakwireless.com/wisblock/rak12018/datasheet/rak12018_ntrig.png
   - https://images.docs.rakwireless.com/wisblock/rak12018/datasheet/rak12018_light.png
   - https://images.docs.rakwireless.com/wisblock/rak12018/datasheet/rak12018_buzzer.png
+  store: https://store.rakwireless.com/products/rak12018-wisblock-code-scanner
   tags:
   - barcode
   - qr-code
   - scanner
   - uart
   type: WisIO
+  variants:
+  - pid: '110056'
 rak12019:
   category: sensor
   chip: Lite-On LTR-390UV-01
@@ -725,6 +845,7 @@ rak12019:
   i2c_address: '0x53'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12019/rak12019.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -738,11 +859,14 @@ rak12019:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12019/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/rak12019-wisblock-uv-sensor
   tags:
   - uv
   - light
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100057'
 rak12020:
   category: sensor
   chip: AMS TSL25911FN
@@ -751,6 +875,7 @@ rak12020:
   i2c_address: '0x29'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12020/rak12020.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -768,10 +893,13 @@ rak12020:
   - R13 enables VDD (default), R7 enables 3V3_S
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12020/datasheet/rak12020-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-light-sensor-rak12020
   tags:
   - light
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100207'
 rak12021:
   category: sensor
   chip: AMS TCS37725FN
@@ -780,6 +908,7 @@ rak12021:
   i2c_address: '0x29'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12021/rak12021.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -793,12 +922,15 @@ rak12021:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12021/datasheet/rak12021-schematic.png
+  store: https://store.rakwireless.com/products/rak12021-wisblock-rgb-sensor
   tags:
   - light
   - rgb
   - color
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100071'
 rak12022:
   category: sensor
   chip: Analog Devices MAX31865
@@ -806,6 +938,7 @@ rak12022:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak12022/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12022/rak12022.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -823,12 +956,18 @@ rak12022:
   - R9 enables SPI_CS on default CS line (default), R12 connects CS to IO3 and R13 connects CS to IO4
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12022/datasheet/rak12022_schematic.png
+  store: https://store.rakwireless.com/products/max31865-pt100-temperature-sensor-module-rak12022
   tags:
   - temperature
   - pt100
   - rtd
   - spi
   type: WisIO
+  variants:
+  - option: With PT100 Sensor
+    pid: '110189'
+  - option: Without PT100 Sensor
+    pid: '110192'
 rak12023:
   category: sensor
   description: RAK12023 Soil Moisture Sensor Connector
@@ -836,6 +975,7 @@ rak12023:
   i2c_address: '0x20'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12023/rak12023.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -864,6 +1004,7 @@ rak12025:
   i2c_address: '0x68'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12025/rak12025.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -879,11 +1020,14 @@ rak12025:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12025/datasheet/rak12025_schematics.png
+  store: https://store.rakwireless.com/products/rak12025-wisblock-gyroscope-sensor
   tags:
   - gyroscope
   - motion
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100072'
 rak12027:
   category: sensor
   chip: Omron D7S
@@ -893,6 +1037,7 @@ rak12027:
   i2c_address: '0x55'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12027/rak12027.jpg
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -908,6 +1053,7 @@ rak12027:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12027/datasheet/rak12027-schem.jpg
+  store: https://store.rakwireless.com/products/earthquake-sensor-omron-d7s-rak12027
   tags:
   - earthquake
   - seismic
@@ -915,12 +1061,15 @@ rak12027:
   - motion
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100106'
 rak12028:
   category: sensor
   description: RAK12028 T-Beam-Fork Connector Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak12028/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12028/rak12028.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -951,6 +1100,7 @@ rak12029:
   i2c_address: '0x2A'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12029/rak12029.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -967,12 +1117,15 @@ rak12029:
   - https://images.docs.rakwireless.com/wisblock/rak12029/datasheet/i2c_circuit.png
   - https://images.docs.rakwireless.com/wisblock/rak12029/datasheet/i2c_address.png
   - https://images.docs.rakwireless.com/wisblock/rak12029/datasheet/clock_circuit.png
+  store: https://store.rakwireless.com/products/rak12029-inductive-proximity-sensor
   tags:
   - inductive
   - proximity
   - metal-detection
   - i2c
   type: WisIO
+  variants:
+  - pid: '110074'
 rak12031:
   category: sensor
   chip: Omron EE-SX1041
@@ -980,6 +1133,7 @@ rak12031:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak12031/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12031/rak12031.png
+  lifecycle: released
   mapping:
     2: GND
     10: SIGNAL_PIN (NC)
@@ -1006,6 +1160,7 @@ rak12032:
   i2c_address: '0x1D'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12032/rak12032.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -1023,11 +1178,14 @@ rak12032:
   - I2C address 0x1D with R5 populated (default), 0x53 if R6 populated
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12032/datasheet/rak12032-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-3-axis-acceleration-sensor-rak12032
   tags:
   - accelerometer
   - motion
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100092'
 rak12033:
   category: sensor
   chip: TDK InvenSense IIM-42652
@@ -1037,6 +1195,7 @@ rak12033:
   i2c_address: '0x69'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12033/rak12033.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -1052,12 +1211,15 @@ rak12033:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12033/datasheet/rak12033-schematic.jpg
+  store: https://store.rakwireless.com/products/rak12033-6-axis-accelerometer
   tags:
   - accelerometer
   - gyroscope
   - motion
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100093'
 rak12034:
   category: sensor
   chip: Bosch BMX160
@@ -1066,6 +1228,7 @@ rak12034:
   i2c_address: '0x69'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12034/rak12034.png
+  lifecycle: eol
   mapping:
     2: GND
     7: I2C_SCL
@@ -1081,6 +1244,7 @@ rak12034:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12034/datasheet/schematic.jpg
+  store: https://store.rakwireless.com/products/rak12034-9-axis-accelerometer
   tags:
   - accelerometer
   - gyroscope
@@ -1088,6 +1252,8 @@ rak12034:
   - motion
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100094'
 rak12035:
   category: sensor
   chip: Atmel ATTINY441-SSU
@@ -1096,6 +1262,7 @@ rak12035:
   i2c_address: '0x20'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12035/rak12035.png
+  lifecycle: released
   notes:
   - Requires RAK12023 Soil Moisture Sensor Connector or RAK14007 Interface Module
   - I2C address is programable via I2C
@@ -1114,6 +1281,7 @@ rak12037:
   i2c_address: '0x61'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12037/rak12037.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1126,6 +1294,7 @@ rak12037:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12037/datasheet/rak12037-schem.jpg
+  store: https://store.rakwireless.com/products/co2-sensor-sensirion-scd30-rak12037
   tags:
   - co2
   - gas
@@ -1133,6 +1302,8 @@ rak12037:
   - environmental
   - i2c
   type: WisIO
+  variants:
+  - pid: '100102'
 rak12039:
   category: sensor
   chip: Plantower PMSA003I
@@ -1141,6 +1312,7 @@ rak12039:
   i2c_address: '0x12'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12039/rak12039.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -1160,6 +1332,7 @@ rak12039:
   - Change SET pin swapping resistors R8 and R14
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12039/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/particle-matter-sensor-plantower-pmsa003i-rak12039
   tags:
   - particulate
   - dust
@@ -1167,6 +1340,8 @@ rak12039:
   - environmental
   - uart
   type: WisIO
+  variants:
+  - pid: '110098'
 rak12040:
   category: sensor
   chip: Panasonic AMG8833
@@ -1176,6 +1351,7 @@ rak12040:
   i2c_address: '0x68'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12040/rak12040.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -1191,6 +1367,7 @@ rak12040:
   - I2C address is 0x68 if R3 populated (default) and 0x69 if R2 populated
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12040/datasheet/rak12040-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-8x8-pixel-ir-array-sensor-rak12040
   tags:
   - ir
   - thermal
@@ -1198,6 +1375,8 @@ rak12040:
   - imaging
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100208'
 rak12044:
   category: sensor
   chip: Texas Instruments DRV5056A4QDBZR
@@ -1206,6 +1385,7 @@ rak12044:
   i2c_address: '0x56'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12044/rak12044.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -1219,11 +1399,14 @@ rak12044:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12044/datasheet/rak12044-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-hall-effect-magnetic-sensor-rak12044
   tags:
   - hall-effect
   - magnetic
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100209'
 rak12047:
   category: sensor
   chip: Sensirion SGP40
@@ -1232,6 +1415,7 @@ rak12047:
   i2c_address: '0x59'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12047/rak12047.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -1243,6 +1427,7 @@ rak12047:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12047/datasheet/rak12047-schem.png
+  store: https://store.rakwireless.com/products/rak12047-voc-sensor-sensirion-sgp40
   tags:
   - voc
   - gas
@@ -1250,6 +1435,8 @@ rak12047:
   - environmental
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100096'
 rak12052:
   category: sensor
   chip: Melexis MLX90640
@@ -1258,6 +1445,7 @@ rak12052:
   i2c_address: '0x33'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12052/rak12052.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1268,6 +1456,7 @@ rak12052:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12052/datasheet/rak12052_schematic.png
+  store: https://store.rakwireless.com/products/32x24-pixel-mlx90640-ir-array-module-rak12052
   tags:
   - thermal
   - ir
@@ -1275,6 +1464,8 @@ rak12052:
   - temperature
   - i2c
   type: WisIO
+  variants:
+  - pid: '100190'
 rak12054:
   category: sensor
   chip: OSRAM AS5600-ASOT
@@ -1283,6 +1474,7 @@ rak12054:
   i2c_address: '0x36'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12054/rak12054.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -1296,12 +1488,15 @@ rak12054:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12054/datasheet/rak12054-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-hall-effect-magnetic-sensor-rak12054
   tags:
   - encoder
   - rotary
   - input
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100210'
 rak12059:
   category: sensor
   description: RAK12059 Liquid Level Sensor
@@ -1310,6 +1505,7 @@ rak12059:
   i2c_address: '0x48'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12059/rak12059.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -1325,11 +1521,19 @@ rak12059:
   - I2C address can be changed to 0x49, 0x4A or 0x4B modifying solder bridge pads
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12059/datasheet/rak12059-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-water-level-sensor-rak12059
   tags:
   - liquid-level
   - water
   - i2c
   type: WisSensor
+  variants:
+  - option: 8.4" (213 mm) sensor length
+    pid: '110211'
+  - option: 12.4" (315 mm) sensor length
+    pid: '110212'
+  - option: 24.34" (618 mm) sensor length
+    pid: '110213'
 rak12500:
   category: sensor
   chip: u-blox ZOE-M8Q
@@ -1339,6 +1543,7 @@ rak12500:
   i2c_address: '0x42'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12500/rak12500.png
+  lifecycle: eol
   mapping:
     1: UART_RX
     2: GND
@@ -1353,6 +1558,7 @@ rak12500:
     24: UART_TX
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12500/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/wisblock-gnss-location-module-rak12500
   tags:
   - gnss
   - gps
@@ -1361,6 +1567,8 @@ rak12500:
   - i2c
   - uart
   type: WisSensor
+  variants:
+  - pid: '110016'
 rak12501:
   category: sensor
   chip: Quectel L76K
@@ -1369,6 +1577,7 @@ rak12501:
   double: true
   images:
   - https://images.docs.rakwireless.com/wisblock/rak12501/rak12501.png
+  lifecycle: released
   mapping:
     1: TXD
     2: GND
@@ -1379,6 +1588,7 @@ rak12501:
     24: RXD
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak12501/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/wisblock-rak12501-gnss-module
   tags:
   - gnss
   - gps
@@ -1386,6 +1596,8 @@ rak12501:
   - tracking
   - uart
   type: WisSensor
+  variants:
+  - pid: '110218'
 rak13001:
   category: io
   chip: HONGFA HF46F
@@ -1393,6 +1605,7 @@ rak13001:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13001/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13001/rak13001.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1410,18 +1623,22 @@ rak13001:
   - Remap DO signal modifying resistors R2, R5 and R8
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13001/datasheet/rak13001-schematic.png
+  store: https://store.rakwireless.com/products/relay-io-rak13001
   tags:
   - relay
   - switch
   - control
   - gpio
   type: WisIO
+  variants:
+  - pid: '100038'
 rak13002:
   category: io
   description: RAK13002 IO Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13002/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13002/rak13002.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1457,11 +1674,14 @@ rak13002:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13002/datasheet/image-20210329161838694.png
+  store: https://store.rakwireless.com/products/adapter-module-rak13002
   tags:
   - io-expansion
   - gpio
   - breakout
   type: WisIO
+  variants:
+  - pid: '100029'
 rak13003:
   category: io
   chip: Microchip MCP23017
@@ -1470,6 +1690,7 @@ rak13003:
   i2c_address: '0x20'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13003/rak13003.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1488,11 +1709,14 @@ rak13003:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13003/datasheet/module-schematic.png
+  store: https://store.rakwireless.com/products/io-expansion-module-rak13003
   tags:
   - io-expansion
   - gpio
   - i2c
   type: WisIO
+  variants:
+  - pid: '100026'
 rak13004:
   category: io
   chip: NXP Semiconductors PCA9685
@@ -1501,6 +1725,7 @@ rak13004:
   i2c_address: '0x47'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13004/rak13004.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1514,11 +1739,14 @@ rak13004:
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13004/datasheet/rak13004-schematic.png
   - https://images.docs.rakwireless.com/wisblock/rak13004/datasheet/device-adress-a2-a0.png
+  store: https://store.rakwireless.com/products/pwm-expansion-module-rak13004
   tags:
   - pwm
   - servo
   - i2c
   type: WisIO
+  variants:
+  - pid: '100027'
 rak13005:
   category: communication
   chip: Infineon TLE7259-3
@@ -1526,6 +1754,7 @@ rak13005:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13005/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13005/rak13005.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1538,11 +1767,17 @@ rak13005:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13005/datasheet/rak13005-schematic.png
+  store: https://store.rakwireless.com/products/lin-bus-module-rak13005
   tags:
   - lin
   - automotive
   - serial
   type: WisIO
+  variants:
+  - option: Slave Node
+    pid: '100034'
+  - option: Master Node
+    pid: '100083'
 rak13006:
   category: communication
   chip: Microchip MCP2518FD
@@ -1550,6 +1785,7 @@ rak13006:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13006/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13006/rak13006.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1569,12 +1805,15 @@ rak13006:
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13006/datasheet/can-chip-phy.png
   - https://images.docs.rakwireless.com/wisblock/rak13006/datasheet/5v-boost.png
+  store: https://store.rakwireless.com/products/can-bus-interface-microchip-mcp2518fd-rak13006
   tags:
   - can
   - automotive
   - industrial
   - spi
   type: WisIO
+  variants:
+  - pid: '100099'
 rak13007:
   category: io
   chip: G5LE-14-DC3
@@ -1582,6 +1821,7 @@ rak13007:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13007/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13007/rak13007.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1596,18 +1836,22 @@ rak13007:
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13007/datasheet/rak13007-schematics.png
   - https://images.docs.rakwireless.com/wisblock/rak13007/datasheet/relay-schematic.png
+  store: https://store.rakwireless.com/products/rak13007-wisblock-relay
   tags:
   - relay
   - switch
   - control
   - gpio
   type: WisIO
+  variants:
+  - pid: '100058'
 rak13009:
   category: io
   description: RAK13009 QWIIC Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13009/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13009/rak13009.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -1621,17 +1865,21 @@ rak13009:
   - I2C address will depend on the sensor connected to it
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13009/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/rak13009-wisblock-qwiic-interface
   tags:
   - qwiic
   - i2c
   - connector
   type: WisSensor
+  variants:
+  - pid: '110075'
 rak13010:
   category: communication
   description: RAK13010 SDI Interface
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13010/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13010/rak13010.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -1646,11 +1894,14 @@ rak13010:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13010/datasheet/rak13010-schem.jpg
+  store: https://store.rakwireless.com/products/sdi-12-interface-rak13010
   tags:
   - sdi-12
   - environmental
   - serial
   type: WisIO
+  variants:
+  - pid: '100100'
 rak13011:
   category: sensor
   chip: MK04-1A66B
@@ -1659,6 +1910,7 @@ rak13011:
   double: true
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13011/rak13011.png
+  lifecycle: released
   mapping:
     2: GND
     9: VDD
@@ -1668,11 +1920,14 @@ rak13011:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13011/datasheet/rak13011_schematic.png
+  store: https://store.rakwireless.com/products/wisblock-magnetic-switch-rak13011
   tags:
   - magnetic
   - switch
   - gpio
   type: WisSensor
+  variants:
+  - pid: '110062'
 rak13101:
   category: communication
   chip: Quectel MC20CE
@@ -1680,6 +1935,7 @@ rak13101:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13101/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13101/rak13101.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -1699,6 +1955,7 @@ rak13101:
   - https://images.docs.rakwireless.com/wisblock/rak13101/datasheet/io_connector.png
   - https://images.docs.rakwireless.com/wisblock/rak13101/datasheet/usb_debug.png
   - https://images.docs.rakwireless.com/wisblock/rak13101/datasheet/led_pwrkey.png
+  store: https://store.rakwireless.com/products/wisblock-gsm-module-rak13101
   tags:
   - gsm
   - cellular
@@ -1706,6 +1963,8 @@ rak13101:
   - sms
   - uart
   type: WisIO
+  variants:
+  - pid: '110050'
 rak13102:
   category: communication
   chip: Blues.IO NoteCard NOTE-NBGL-500
@@ -1714,6 +1973,7 @@ rak13102:
   i2c_address: '0x17'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13102/rak13102.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -1755,12 +2015,18 @@ rak13102:
   - https://images.docs.rakwireless.com/wisblock/rak13102/datasheet/usb_debug.png
   - https://images.docs.rakwireless.com/wisblock/rak13102/datasheet/m2-connector.png
   - https://images.docs.rakwireless.com/wisblock/rak13102/datasheet/sensor-slot.png
+  store: https://store.rakwireless.com/products/wisblock-blues-notecarrier-rak13102
   tags:
   - cellular
   - notecard
   - iot-cloud
   - i2c
   type: WisIO
+  variants:
+  - option: Without NoteCard
+    pid: '110134'
+  - option: With NoteCard V1 NBGL-500
+    pid: '110135'
 rak13300:
   category: communication
   chip: Semtech SX1262
@@ -1768,6 +2034,7 @@ rak13300:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13300/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13300/rak13300.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1794,10 +2061,26 @@ rak13300:
   - https://images.docs.rakwireless.com/certification/fcc.png
   - https://images.docs.rakwireless.com/certification/ised.png
   - https://images.docs.rakwireless.com/certification/ukca.png
+  store: https://store.rakwireless.com/products/rak13300-wisblock-lpwan
   tags:
   - lora
   - spi
   type: WisIO
+  variants:
+  - band: RU864
+    pid: '103003'
+  - band: IN865
+    pid: '104005'
+  - band: EU868
+    pid: '105006'
+  - band: US915
+    pid: '106005'
+  - band: AU915
+    pid: '107005'
+  - band: KR920
+    pid: '108005'
+  - band: AS923
+    pid: '109005'
 rak13302:
   category: communication
   chip: Semtech SX1262
@@ -1805,6 +2088,7 @@ rak13302:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13302/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13302/rak13302.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -1824,11 +2108,25 @@ rak13302:
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13302/datasheet/rak13302-module-pinout.png
   - https://images.docs.rakwireless.com/wisblock/rak13302/datasheet/sx162.png
+  store: https://store.rakwireless.com/products/rak13302-meshtastic-1w-lora-module
   tags:
   - lora
   - long-range
   - spi
   type: WisIO
+  variants:
+  - band: 800MHz
+    option: Battery Powered
+    pid: '115284'
+  - band: 800MHz
+    option: External 5V Powered
+    pid: '115285'
+  - band: 900MHz
+    option: Battery Powered
+    pid: '116260'
+  - band: 900MHz
+    option: External 5V Powered
+    pid: '116261'
 rak13600:
   category: communication
   chip: NXP PN532
@@ -1837,6 +2135,7 @@ rak13600:
   i2c_address: '0x59'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13600/rak13600.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1862,12 +2161,15 @@ rak13600:
   - Change I2C signals removing R19 and R20 and populating R26 and R27
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13600/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/rak13600-wisblock-nfc-reader
   tags:
   - nfc
   - rfid
   - contactless
   - spi
   type: WisIO
+  variants:
+  - pid: '110061'
 rak13800:
   category: communication
   chip: WIZnet W5100S-L
@@ -1875,6 +2177,7 @@ rak13800:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13800/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13800/rak13800.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1899,11 +2202,14 @@ rak13800:
   - https://images.docs.rakwireless.com/wisblock/rak13800/datasheet/rak13800_w5100s.png
   - https://images.docs.rakwireless.com/wisblock/rak13800/datasheet/rak13800-eth-rj.png
   - https://images.docs.rakwireless.com/wisblock/rak13800/datasheet/image-20211116120716038.png
+  store: https://store.rakwireless.com/products/rak13800-wisblock-ethernet-interface
   tags:
   - ethernet
   - networking
   - spi
   type: WisIO
+  variants:
+  - pid: '100076'
 rak13801:
   category: communication
   chip: Decawave DW1000
@@ -1911,6 +2217,7 @@ rak13801:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak13801/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak13801/rak13801.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -1938,12 +2245,15 @@ rak13801:
   - Populate R19 to control power via EN signal
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak13801/datasheet/rak13801-schem.jpg
+  store: https://store.rakwireless.com/products/uwb-module-decawave-dwm1000-rak13801
   tags:
   - uwb
   - ranging
   - positioning
   - spi
   type: WisIO
+  variants:
+  - pid: '100101'
 rak14000:
   category: display
   chip: Solomon Systech Limited SSD1680
@@ -1951,6 +2261,7 @@ rak14000:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak14000/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14000/rak14000.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -1969,12 +2280,18 @@ rak14000:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak14000/datasheet/driver-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-epd-module-rak14000
   tags:
   - display
   - e-ink
   - e-paper
   - spi
   type: WisIO
+  variants:
+  - option: white-black display panel
+    pid: '110021'
+  - option: white-black-red display panel
+    pid: '110024'
 rak14001:
   category: display
   chip: On Semiconductors NCP5623B
@@ -1983,6 +2300,7 @@ rak14001:
   i2c_address: '0x38'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14001/rak14001.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -1996,12 +2314,15 @@ rak14001:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak14001/datasheet/rak14001-schematic.png
+  store: https://store.rakwireless.com/products/rgb-led-module-rak14001
   tags:
   - led
   - rgb
   - lighting
   - i2c
   type: WisIO
+  variants:
+  - pid: '100039'
 rak14002:
   category: io
   chip: Microchip CAP1293
@@ -2010,6 +2331,7 @@ rak14002:
   i2c_address: '0x28'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14002/rak14002.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2021,12 +2343,15 @@ rak14002:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak14002/datasheet/rak14002-schematic.png
+  store: https://store.rakwireless.com/products/3-channel-touch-pad-module-rak14002
   tags:
   - touch
   - button
   - input
   - i2c
   type: WisIO
+  variants:
+  - pid: '100028'
 rak14003:
   category: display
   chip: Hongke Lighting KEM-102510A-RYG
@@ -2035,6 +2360,7 @@ rak14003:
   i2c_address: '0x04'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14003/rak14003.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2046,12 +2372,15 @@ rak14003:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak14003/datasheet/rak14003-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-led-bar-module-rak14003
   tags:
   - led
   - bargraph
   - indicator
   - i2c
   type: WisIO
+  variants:
+  - pid: '100040'
 rak14004:
   category: io
   chip: Microchip ATMEGA328PB-AU
@@ -2060,6 +2389,7 @@ rak14004:
   i2c_address: '0x5F'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14004/rak14004.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2094,6 +2424,7 @@ rak14006:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak14006/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14006/rak14006.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2110,18 +2441,22 @@ rak14006:
   - https://images.docs.rakwireless.com/wisblock/rak14006/datasheet/signal-input.png
   - https://images.docs.rakwireless.com/wisblock/rak14006/datasheet/rotation-direction.png
   - https://images.docs.rakwireless.com/wisblock/rak14006/datasheet/pinout.png
+  store: https://store.rakwireless.com/products/rak14006-wisblock-rotary-input
   tags:
   - rotary
   - encoder
   - input
   - gpio
   type: WisIO
+  variants:
+  - pid: '100064'
 rak14007:
   category: io
   description: RAK14007 Interface Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak14007/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14007/rak14007.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -2153,6 +2488,7 @@ rak14008:
   i2c_address: '0x73'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14008/rak14008.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -2167,17 +2503,21 @@ rak14008:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak14008/datasheet/rak14008-schematic.png
+  store: https://store.rakwireless.com/products/rak14008-gesture-recognition-sensor
   tags:
   - gesture
   - proximity
   - i2c
   type: WisIO
+  variants:
+  - pid: '100078'
 rak14009:
   category: io
   description: RAK14009 3x3 Keypad Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak14009/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14009/rak14009.png
+  lifecycle: released
   notes:
   - Requires RAK14004 Keypad Module
   schematics:
@@ -2193,6 +2533,7 @@ rak14010:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak14010/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14010/rak14010.png
+  lifecycle: released
   notes:
   - Requires RAK14004 Keypad Module
   schematics:
@@ -2208,6 +2549,7 @@ rak14011:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak14011/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14011/rak14011.png
+  lifecycle: released
   notes:
   - Requires RAK14004 Keypad Module
   schematics:
@@ -2224,6 +2566,7 @@ rak14012:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak14012/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14012/rak14012.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -2244,12 +2587,15 @@ rak14012:
   - https://images.docs.rakwireless.com/wisblock/rak14012/datasheet/boost.png
   - https://images.docs.rakwireless.com/wisblock/rak14012/datasheet/power.png
   - https://images.docs.rakwireless.com/wisblock/rak14012/datasheet/connector_for_led.png
+  store: https://store.rakwireless.com/products/rak14012-wisblock-16x16-rgb-led-matrix
   tags:
   - led
   - matrix
   - display
   - i2c
   type: WisIO
+  variants:
+  - pid: '110079'
 rak14013:
   category: io
   chip: ATMEL ATTINY441-SSU
@@ -2258,6 +2604,7 @@ rak14013:
   i2c_address: '0x21'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14013/rak14013.png
+  lifecycle: released
   notes:
   - Requires RAK14007 Interface Module
   - I2C address can be changed via I2C
@@ -2276,6 +2623,7 @@ rak14014:
   i2c_address: '0x38'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak14014/rak14014.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2296,12 +2644,15 @@ rak14014:
   - https://images.docs.rakwireless.com/wisblock/rak14014/datasheet/display-conn.png
   - https://images.docs.rakwireless.com/wisblock/rak14014/datasheet/touch-conn.png
   - https://images.docs.rakwireless.com/wisblock/rak14014/datasheet/button-conn.png
+  store: https://store.rakwireless.com/products/240x320-pixel-full-color-tft-display-with-touch-screen-rak14014
   tags:
   - display
   - lcd
   - touchscreen
   - spi
   type: WisIO
+  variants:
+  - pid: '110191'
 rak15000:
   category: storage
   chip: Microchip AT24CM02
@@ -2310,6 +2661,7 @@ rak15000:
   i2c_address: '0x50'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak15000/rak15000.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -2326,12 +2678,15 @@ rak15000:
   - I2C address can be changed to 0x54 by moving resistor from R4 to R3
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak15000/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/wisblock-eeprom-module-rak15000
   tags:
   - eeprom
   - storage
   - memory
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100017'
 rak15001:
   category: storage
   chip: GigaDevice GD25Q16CNIG
@@ -2339,6 +2694,7 @@ rak15001:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak15001/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak15001/rak15001.png
+  lifecycle: released
   mapping:
     2: GND
     3: SPI_CS
@@ -2357,18 +2713,22 @@ rak15001:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak15001/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/wisblock-flash-module-rak15001
   tags:
   - flash
   - storage
   - memory
   - spi
   type: WisSensor
+  variants:
+  - pid: '100022'
 rak15002:
   category: storage
   description: RAK15002 SD Card Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak15002/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak15002/rak15002.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2382,11 +2742,14 @@ rak15002:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak15002/datasheet/module-schematic.png
+  store: https://store.rakwireless.com/products/sd-card-module-rak15002
   tags:
   - sd-card
   - storage
   - spi
   type: WisIO
+  variants:
+  - pid: '100031'
 rak15003:
   category: storage
   chip: Fujitsu MB85RC256VPNF-G-JNERE1
@@ -2395,6 +2758,7 @@ rak15003:
   i2c_address: '0x56'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak15003/rak15003.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -2408,12 +2772,15 @@ rak15003:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak15003/datasheet/rak15003-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-32kbyte-fram-nvram-module-rak15003
   tags:
   - fram
   - storage
   - memory
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100214'
 rak15004:
   category: storage
   chip: FUJITSU MB85RC512T
@@ -2422,6 +2789,7 @@ rak15004:
   i2c_address: '0x56'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak15004/rak15004.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -2435,12 +2803,15 @@ rak15004:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak15004/datasheet/rak15004-schem.png
+  store: https://store.rakwireless.com/products/fujitsu-mb85rc512t-512-kbit-fram-memory-module-rak15004
   tags:
   - fram
   - storage
   - memory
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100188'
 rak15005:
   category: storage
   chip: Fujitsu MB85RC1MTPNF
@@ -2449,6 +2820,7 @@ rak15005:
   i2c_address: '0x56'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak15005/rak15005.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -2462,12 +2834,15 @@ rak15005:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak15005/datasheet/rak15005-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-128kbyte-fram-nvram-module-rak15005
   tags:
   - fram
   - storage
   - memory
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100215'
 rak15006:
   category: storage
   chip: Fujitsu MB85RS4MT
@@ -2475,6 +2850,7 @@ rak15006:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak15006/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak15006/rak15006.png
+  lifecycle: released
   mapping:
     2: GND
     3: SPI_CS
@@ -2492,12 +2868,15 @@ rak15006:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak15006/datasheet/rak15006-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-512kbyte-fram-nvram-module-rak15006
   tags:
   - fram
   - storage
   - memory
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100216'
 rak15007:
   category: storage
   chip: Cypress CY15B108QN
@@ -2505,6 +2884,7 @@ rak15007:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak15007/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak15007/rak15007.png
+  lifecycle: released
   mapping:
     2: GND
     3: SPI_CS
@@ -2522,12 +2902,15 @@ rak15007:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak15007/datasheet/rak15007-schematic.png
+  store: https://store.rakwireless.com/products/1mbyte-fram-nvram-module-infinion-cy15x108qn
   tags:
   - fram
   - storage
   - memory
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100138'
 rak16000:
   category: sensor
   chip: Texas Instruments INA219
@@ -2536,6 +2919,7 @@ rak16000:
   i2c_address: '0x41'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak16000/rak16000.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2549,11 +2933,14 @@ rak16000:
   - https://images.docs.rakwireless.com/wisblock/rak16000/datasheet/rak16000_pup.png
   - https://images.docs.rakwireless.com/wisblock/rak16000/datasheet/image-20210722204440705.png
   - https://images.docs.rakwireless.com/wisblock/rak16000/datasheet/rak16000_sch.png
+  store: https://store.rakwireless.com/products/rak16000
   tags:
   - current
   - power-monitoring
   - i2c
   type: WisIO
+  variants:
+  - pid: '100047'
 rak16001:
   category: io
   chip: Texas Instruments ADS7830
@@ -2562,6 +2949,7 @@ rak16001:
   i2c_address: '0x48'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak16001/rak16001.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2572,12 +2960,15 @@ rak16001:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak16001/datasheet/rak16001-schematic.png
+  store: https://store.rakwireless.com/products/rak16001-wisblock-adc-module
   tags:
   - adc
   - analog
   - measurement
   - i2c
   type: WisIO
+  variants:
+  - pid: '100068'
 rak16002:
   category: sensor
   chip: Analog Devices LTC2941IDCB
@@ -2586,6 +2977,7 @@ rak16002:
   i2c_address: '0x64'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak16002/rak16002.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -2597,12 +2989,15 @@ rak16002:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak16002/datasheet/rak16002_schematic.png
+  store: https://store.rakwireless.com/products/rak16002-coulomb-sensor
   tags:
   - coulomb
   - battery
   - power-monitoring
   - i2c
   type: WisIO
+  variants:
+  - pid: '100084'
 rak17000:
   category: io
   chip: Texas Instruments DRV8833
@@ -2610,6 +3005,7 @@ rak17000:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak17000/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak17000/rak17000.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -2624,12 +3020,15 @@ rak17000:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak17000/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/motor-control-module-rak17000
   tags:
   - motor
   - dc-motor
   - actuator
   - i2c
   type: WisIO
+  variants:
+  - pid: '100037'
 rak17001:
   category: io
   chip: ST STSPIN250
@@ -2637,6 +3036,7 @@ rak17001:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak17001/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak17001/rak17001.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -2657,12 +3057,15 @@ rak17001:
   - Populate R15 to enable RESET on IO1
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak17001/datasheet/rak17001-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-h-bridge-motor-driver-rak17001
   tags:
   - motor
   - h-bridge
   - actuator
   - gpio
   type: WisIO
+  variants:
+  - pid: '100217'
 rak18000:
   category: io
   chip: ST MP34DT06J
@@ -2670,6 +3073,7 @@ rak18000:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak18000/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak18000/rak18000.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2681,12 +3085,15 @@ rak18000:
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak18000/datasheet/wisio-connection.png
   - https://images.docs.rakwireless.com/wisblock/rak18000/datasheet/digital-microphone.png
+  store: https://store.rakwireless.com/products/wisblock-microphone-module-rak18000
   tags:
   - microphone
   - audio
   - stereo
   - pdm
   type: WisIO
+  variants:
+  - pid: '100020'
 rak18001:
   category: io
   chip: Jiangsu Huaneng Electronics MLT-5020
@@ -2694,6 +3101,7 @@ rak18001:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak18001/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak18001/rak18001.png
+  lifecycle: released
   mapping:
     2: GND
     9: 3V3
@@ -2707,12 +3115,15 @@ rak18001:
   - R6 enables PWM2 (default), R5 enables PWM1
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak18001/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/wisblock-buzzer-module-rak18001
   tags:
   - buzzer
   - audio
   - alert
   - pwm
   type: WisSensor
+  variants:
+  - pid: '100019'
 rak18003:
   category: io
   chip: 3PEAK TPT29555
@@ -2723,6 +3134,7 @@ rak18003:
   - '0x25'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak18003/rak18003.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -2752,11 +3164,14 @@ rak18003:
   - Change from 3V3_S to 3V3 by swapping resistors R1 and R2
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak18003/datasheet/rak18003-schematic-1.png
+  store: https://store.rakwireless.com/products/wisblock-audio-interposer-rak18003
   tags:
   - audio
   - interposer
   - i2s
   type: WisIO
+  variants:
+  - pid: '110121'
 rak18030:
   category: io
   chip: Knowles SPK0641HT4H-1
@@ -2764,6 +3179,7 @@ rak18030:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak18030/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak18030/rak18030.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2775,11 +3191,14 @@ rak18030:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak18030/datasheet/rak18030-schem.png
+  store: https://store.rakwireless.com/products/pdm-microphone-sensor-20-20khz-knowles-spk0641ht4h-1-rak18030
   tags:
   - microphone
   - audio
   - pdm
   type: WisIO
+  variants:
+  - pid: '110066'
 rak18031:
   category: io
   chip: STMicroelectronics MP34DT06JTR
@@ -2787,6 +3206,7 @@ rak18031:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak18031/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak18031/rak18031.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2798,11 +3218,14 @@ rak18031:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak18031/datasheet/rak18031-schem.png
+  store: https://store.rakwireless.com/products/pdm-microphone-sensor-20-10khz-stmicroelectronics-mp34dt06j-rak18031
   tags:
   - microphone
   - audio
   - pdm
   type: WisIO
+  variants:
+  - pid: '110080'
 rak18032:
   category: io
   chip: Knowles SPH0655LM4H-1
@@ -2810,6 +3233,7 @@ rak18032:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak18032/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak18032/rak18032.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2821,18 +3245,22 @@ rak18032:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak18032/datasheet/rak18032-schem.png
+  store: https://store.rakwireless.com/products/pdm-ultrasonic-microphone-sensor-knowles-sph0641lu4h-1-rak18032
   tags:
   - microphone
   - audio
   - ultrasonic
   - pdm
   type: WisIO
+  variants:
+  - pid: '110111'
 rak18033:
   category: io
   description: RAK18033 Audio Stereo Microphone Header Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak18033/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak18033/rak18033.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -2844,11 +3272,14 @@ rak18033:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak18033/datasheet/rak18033-schem.png
+  store: https://store.rakwireless.com/products/stereo-pdm-microphone-header-rak18033
   tags:
   - microphone
   - audio
   - stereo
   type: WisIO
+  variants:
+  - pid: '110112'
 rak18040:
   category: io
   chip: Nuvoton NAU85L40B
@@ -2856,6 +3287,7 @@ rak18040:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak18040/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak18040/rak18040.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -2878,12 +3310,15 @@ rak18040:
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak18040/datasheet/rak18040_wisblock_interposer_amp_mic_ldo.png
   - https://images.docs.rakwireless.com/wisblock/rak18040/datasheet/rak18040_adc_analog_filter.png
+  store: https://store.rakwireless.com/products/analog-microphone-to-i2s-module-nuvoton-nau85l40b-rak18040
   tags:
   - microphone
   - audio
   - analog
   - i2s
   type: WisIO
+  variants:
+  - pid: '110113'
 rak18041:
   category: io
   chip: Shenghuanyu SHY-B9750MUP2.8-C1033
@@ -2891,6 +3326,7 @@ rak18041:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak18041/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak18041/rak18041.png
+  lifecycle: released
   notes:
   - Requires RAK18040 Audio Analog Microphone to I2S Module
   schematics:
@@ -2910,6 +3346,7 @@ rak18060:
   - '0x4F'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak18060/rak18060.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -2933,6 +3370,7 @@ rak18060:
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak18060/datasheet/rak18060_wisblock_board_connector_power_select.png
   - https://images.docs.rakwireless.com/wisblock/rak18060/datasheet/rak18060_left_right_channel.png
+  store: https://store.rakwireless.com/products/5-6w-stereo-amplifier-texas-instruments-tas2560-rak18060
   tags:
   - amplifier
   - audio
@@ -2940,6 +3378,8 @@ rak18060:
   - stereo
   - i2s
   type: WisIO
+  variants:
+  - pid: '110114'
 rak18061:
   category: io
   chip: TI TAS2560
@@ -2948,6 +3388,7 @@ rak18061:
   i2c_address: '0x4C'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak18061/rak18061.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -2971,12 +3412,15 @@ rak18061:
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak18061/datasheet/rak18061_wisblock_dsp_connector_power_select.png
   - https://images.docs.rakwireless.com/wisblock/rak18061/datasheet/rak18061_left_right_channel.png
+  store: https://store.rakwireless.com/products/5-6w-amplifier-texas-instruments-tas2560-rak18061
   tags:
   - amplifier
   - audio
   - speaker
   - i2s
   type: WisIO
+  variants:
+  - pid: '110115'
 rak18080:
   category: io
   chip: Synaptics DBM10L
@@ -2984,6 +3428,7 @@ rak18080:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak18080/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak18080/rak18080.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -3027,6 +3472,7 @@ rak19001:
   form_factor: large
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19001/rak19001.png
+  lifecycle: released
   naming:
     3V3: 3V3
     3V3_S: 3V3_S
@@ -3074,10 +3520,13 @@ rak19001:
     SENSOR_F:
       double: true
       layer: bottom
+  store: https://store.rakwireless.com/products/rak19001-wisblock-dual-io-base-board
   tags:
   - base-board
   - dual-io
   type: WisBase
+  variants:
+  - pid: '110081'
 rak19002:
   category: power
   chip: Texas Instruments TPS61046
@@ -3085,6 +3534,7 @@ rak19002:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak19002/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19002/rak19002.png
+  lifecycle: released
   mapping:
     2: GND
     9: VDD
@@ -3098,11 +3548,14 @@ rak19002:
   - R3 enables EN2 (default), R1 enables EN1
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19002/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/wisblock-boost-module-rak19002
   tags:
   - power
   - boost
   - voltage
   type: WisSensor
+  variants:
+  - pid: '110155'
 rak19003:
   category: base
   core_socket: WB_CORE_S1
@@ -3111,6 +3564,7 @@ rak19003:
   form_factor: mini
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19003/rak19003.png
+  lifecycle: released
   naming:
     3V3: 3V3
     3V3_S: 3V3_S
@@ -3145,10 +3599,13 @@ rak19003:
       layer: bottom
       1: UART1_TX
       24: UART1_RX
+  store: https://store.rakwireless.com/products/wisblock-base-board-rak19003
   tags:
   - base-board
   - compact
   type: WisBase
+  variants:
+  - pid: '110035'
 rak19004:
   category: power
   chip: Texas Instruments TPS55165-Q1
@@ -3156,26 +3613,34 @@ rak19004:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak19004/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19004/rak19004.png
+  lifecycle: released
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19004/datasheet/rak19004-schematic.png
+  store: https://store.rakwireless.com/products/wisblock-green-power-module-rak19004
   tags:
   - power
   - green
   - energy-harvesting
   type: WisModule
+  variants:
+  - pid: '110049'
 rak19005:
   category: io
   description: RAK19005 Sensor Extension Cable
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak19005/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19005/rak19005.png
+  lifecycle: released
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19005/datasheet/rak19005-schematic1.png
+  store: https://store.rakwireless.com/products/fpc-extension-cable-for-slot-a-to-d-rak19005
   tags:
   - cable
   - accessory
   - sensor-extension
   type: Accessories
+  variants:
+  - pid: '110232'
 rak19006:
   category: power
   chip: ConvenientPower CPS3008
@@ -3183,6 +3648,7 @@ rak19006:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak19006/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19006/rak19006.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -3191,11 +3657,14 @@ rak19006:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19006/datasheet/rak19006-schematic.png
+  store: https://store.rakwireless.com/products/wireless-charge-module-rak19006
   tags:
   - wireless-charging
   - power
   - qi
   type: WisIO
+  variants:
+  - pid: '110030'
 rak19007:
   category: base
   core_socket: WB_CORE_S1
@@ -3204,6 +3673,7 @@ rak19007:
   form_factor: normal
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19007/rak19007.png
+  lifecycle: released
   naming:
     3V3: 3V3
     3V3_S: 3V3_S
@@ -3246,22 +3716,29 @@ rak19007:
       layer: bottom
       1: UART1_TX
       24: UART1_RX
+  store: https://store.rakwireless.com/products/rak19007-wisblock-base-board-2nd-gen
   tags:
   - base-board
   type: WisBase
+  variants:
+  - pid: '110082'
 rak19008:
   category: io
   description: RAK19008 IO Extension Cable
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak19008/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19008/rak19008.png
+  lifecycle: released
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19008/datasheet/rak19008_sch.png
+  store: https://store.rakwireless.com/products/wisblock-io-extension-cable-rak19008
   tags:
   - cable
   - accessory
   - io-extension
   type: Accessories
+  variants:
+  - pid: '100051'
 rak19009:
   category: base
   core_socket: WB_CORE_S1
@@ -3270,6 +3747,7 @@ rak19009:
   form_factor: mini
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19009/rak19009.png
+  lifecycle: released
   naming:
     3V3: 3V3
     3V3_S: 3V3_S
@@ -3302,11 +3780,14 @@ rak19009:
       10: IO6
       12: IO5
       24: UART1_RX
+  store: https://store.rakwireless.com/products/rak19009-mini-base-board-with-power-slot
   tags:
   - base-board
   - compact
   - power-slot
   type: WisBase
+  variants:
+  - pid: '110085'
 rak1901:
   category: sensor
   chip: Sensirion SHTC3
@@ -3315,6 +3796,7 @@ rak1901:
   i2c_address: '0x70'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak1901/rak1901.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -3326,12 +3808,15 @@ rak1901:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak1901/datasheet/rak1901-schematic.png
+  store: https://store.rakwireless.com/products/rak1901-shtc3-temperature-humidity-sensor
   tags:
   - temperature
   - humidity
   - environmental
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100001'
 rak19010:
   category: base
   core_socket: WB_CORE_S1
@@ -3340,6 +3825,7 @@ rak19010:
   form_factor: normal
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19010/rak19010.png
+  lifecycle: released
   naming:
     3V3: 3V3
     3V3_S: 3V3_S
@@ -3375,10 +3861,13 @@ rak19010:
       layer: bottom
       1: UART1_TX
       24: UART1_RX
+  store: https://store.rakwireless.com/products/rak19010-base-board-with-power-slot
   tags:
   - base-board
   - power-slot
   type: WisBase
+  variants:
+  - pid: '110086'
 rak19011:
   category: base
   core_socket: WB_CORE_S1
@@ -3387,6 +3876,7 @@ rak19011:
   form_factor: large
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19011/rak19011.png
+  lifecycle: released
   naming:
     3V3: 3V3
     3V3_S: 3V3_S
@@ -3447,17 +3937,21 @@ rak19011:
     SENSOR_F:
       double: true
       layer: bottom
+  store: https://store.rakwireless.com/products/rak19011-dual-io-base-board-with-power-slot
   tags:
   - base-board
   - dual-io
   - power-slot
   type: WisBase
+  variants:
+  - pid: '110087'
 rak19012:
   category: power
   description: RAK19012 USB LiPo Solar Power Slot Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak19012/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19012/rak19012.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -3478,6 +3972,7 @@ rak19012:
   - The charger's status line (CHRG) does not reach the core. RAK's datasheet lists it on pin 38 (IO6), but that pin stayed unconnected on a board measured while it charged. Only the red LED shows the charge status.
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19012/datasheet/rak19012-schematic.png
+  store: https://store.rakwireless.com/products/rak19012-usb-lipo-solar-power-slot-module
   tags:
   - power
   - usb
@@ -3485,12 +3980,15 @@ rak19012:
   - solar
   - battery
   type: WisPower
+  variants:
+  - pid: '110088'
 rak19013:
   category: power
   description: RAK19013 LiPo Solar Power Slot Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak19013/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19013/rak19013.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -3509,18 +4007,22 @@ rak19013:
   - The charger's status line (CHRG) is treated as not connected to the core, as on the RAK19012. RAK's datasheet and schematic show it on pin 38 (IO6), but that was not measured on this board. Only the red LED shows the charge status.
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19013/datasheet/rak19013-schematic.png
+  store: https://store.rakwireless.com/products/rak19013-lipo-solar-power-slot-module
   tags:
   - power
   - lipo
   - solar
   - battery
   type: WisPower
+  variants:
+  - pid: '110089'
 rak19014:
   category: power
   description: RAK19014 Battery USB Power Slot Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak19014/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19014/rak19014.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -3539,17 +4041,21 @@ rak19014:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19014/datasheet/rak19014-schematic.png
+  store: https://store.rakwireless.com/products/usb-battery-power-slot-module-rak19014
   tags:
   - power
   - usb
   - battery
   type: WisPower
+  variants:
+  - pid: '110104'
 rak19015:
   category: power
   description: RAK19015 Battery Power Slot Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak19015/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19015/rak19015.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -3564,16 +4070,20 @@ rak19015:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19015/datasheet/rak19015-schematic.png
+  store: https://store.rakwireless.com/products/rak19015-battery-power-slot-module
   tags:
   - power
   - battery
   type: WisPower
+  variants:
+  - pid: '100090'
 rak19016:
   category: power
   description: RAK19016 5-24V Power Slot Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak19016/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19016/rak19016.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -3592,17 +4102,21 @@ rak19016:
   - The charger's status line (CHRG) does not reach the core. RAK's datasheet lists it on pin 38 (IO6), but the schematic marks the link to that pin (R10) as not fitted. Only the red LED shows the charge status.
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19016/datasheet/rak19016-schematic.jpg
+  store: https://store.rakwireless.com/products/rak19016-5-24v-power-slot-module
   tags:
   - power
   - dc-input
   - industrial
   type: WisPower
+  variants:
+  - pid: '110091'
 rak19017:
   category: power
   description: RAK19017 POE Slot Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak19017/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19017/rak19017.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -3617,11 +4131,14 @@ rak19017:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19017/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/poe-power-slot-module-rak19017
   tags:
   - power
   - poe
   - ethernet
   type: WisPower
+  variants:
+  - pid: '100105'
 rak19018:
   category: power
   chip: Silvertel Ag9905MT
@@ -3629,16 +4146,20 @@ rak19018:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak19018/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak19018/rak19018.png
+  lifecycle: released
   notes:
   - Requires RAK13800 Ethernet Module
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak19018/datasheet/poe-module.png
   - https://images.docs.rakwireless.com/wisblock/rak19018/datasheet/connectors.png
+  store: https://store.rakwireless.com/products/rak19018-poe-module-for-rak13800
   tags:
   - poe
   - power
   - ethernet
   type: WisModule
+  variants:
+  - pid: '100095'
 rak1902:
   category: sensor
   chip: STMicroelectronics LPS22HB
@@ -3647,6 +4168,7 @@ rak1902:
   i2c_address: '0x5C'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak1902/rak1902.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -3660,12 +4182,15 @@ rak1902:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak1902/datasheet/rak1902-schematics.png
+  store: https://store.rakwireless.com/products/rak1902-kps22hb-barometric-pressure-sensor
   tags:
   - pressure
   - barometer
   - environmental
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100010'
 rak1903:
   category: sensor
   chip: Texas Instruments OPT3001
@@ -3674,6 +4199,7 @@ rak1903:
   i2c_address: '0x44'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak1903/rak1903.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -3687,11 +4213,14 @@ rak1903:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak1903/datasheet/rak1903-schematic.png
+  store: https://store.rakwireless.com/products/rak1903-opt3001dnpr-ambient-light-sensor
   tags:
   - light
   - ambient-light
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100011'
 rak1904:
   category: sensor
   chip: STMicroelectronics LIS3DH
@@ -3700,6 +4229,7 @@ rak1904:
   i2c_address: '0x18'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak1904/rak1904.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -3715,11 +4245,14 @@ rak1904:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak1904/datasheet/rak1904-schematics.png
+  store: https://store.rakwireless.com/products/rak1904-lis3dh-3-axis-acceleration-sensor
   tags:
   - accelerometer
   - motion
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100013'
 rak1905:
   category: sensor
   chip: TDK MPU-9250
@@ -3728,6 +4261,7 @@ rak1905:
   i2c_address: '0x68'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak1905/rak1905.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -3741,6 +4275,7 @@ rak1905:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak1905/datasheet/rak1905-schematic.png
+  store: https://store.rakwireless.com/products/9dof-motion-sensor-tdk-mpu9250-rak1905
   tags:
   - accelerometer
   - gyroscope
@@ -3748,6 +4283,8 @@ rak1905:
   - motion
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100103'
 rak1906:
   category: sensor
   chip: Bosch BME680
@@ -3756,6 +4293,7 @@ rak1906:
   i2c_address: '0x76'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak1906/rak1906.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -3767,6 +4305,7 @@ rak1906:
     23: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak1906/datasheet/rak1906-schematic.png
+  store: https://store.rakwireless.com/products/rak1906-bme680-environment-sensor
   tags:
   - temperature
   - humidity
@@ -3775,6 +4314,8 @@ rak1906:
   - environmental
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100008'
 rak1910:
   category: sensor
   chip: u-Blox MAX-7Q
@@ -3783,6 +4324,7 @@ rak1910:
   double: true
   images:
   - https://images.docs.rakwireless.com/wisblock/rak1910/rak1910.png
+  lifecycle: eol
   mapping:
     1: TXD
     2: GND
@@ -3797,6 +4339,7 @@ rak1910:
     24: RXD
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak1910/datasheet/rak1910_schematic.png
+  store: https://store.rakwireless.com/products/rak1910-max-7q-gnss-location-sensor
   tags:
   - gnss
   - gps
@@ -3804,12 +4347,15 @@ rak1910:
   - tracking
   - uart
   type: WisSensor
+  variants:
+  - pid: '110007'
 rak1920:
   category: io
   description: RAK1920 Sensor Adapter Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak1920/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak1920/rak1920.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -3836,12 +4382,15 @@ rak1920:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak1920/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/rak1920-sensor-adapter-module
   tags:
   - adapter
   - grove
   - qwiic
   - mikrobus
   type: WisIO
+  variants:
+  - pid: '100002'
 rak1921:
   category: display
   chip: Solomon Systech SSD1306
@@ -3850,16 +4399,20 @@ rak1921:
   i2c_address: '0x3C'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak1921/rak1921.png
+  lifecycle: released
   mapping:
     1: VDD
     2: GND
     3: I2C_SCL
     4: I2C_SDA
+  store: https://store.rakwireless.com/products/rak1921-oled-display-panel
   tags:
   - display
   - oled
   - i2c
   type: WisDisplay
+  variants:
+  - pid: '110004'
 rak2305:
   category: communication
   chip: Espressif ESP32-WROVER
@@ -3867,6 +4420,7 @@ rak2305:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak2305/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak2305/rak2305.png
+  lifecycle: eol
   mapping:
     1: VBAT
     2: VBAT
@@ -3896,17 +4450,21 @@ rak2305:
   - Module IO0, IO12, IO14 and IO15 are brought out
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak2305/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/rak2305-wi-fi-extension-board
   tags:
   - wifi
   - esp32
   - spi
   type: WisIO
+  variants:
+  - pid: '110000'
 rak3312:
   category: core
   description: RAK3312 ESP32-S3 LoRaWAN
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak3312/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak3312/rak3312.png
+  lifecycle: released
   lora_chip: Semtech SX1262
   mapping:
     1: VBAT_1
@@ -3954,6 +4512,7 @@ rak3312:
     3V3_S_control: GPIO14
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak3312/rak3312-schematic.svg
+  store: https://store.rakwireless.com/products/wisblock-core-module-rak3312-lora-wifi-ble
   tags:
   - lorawan
   - lora
@@ -3965,12 +4524,18 @@ rak3312:
   - i2c
   - uart
   type: WisCore
+  variants:
+  - band: 800MHz
+    pid: '115233'
+  - band: 900MHz
+    pid: '116208'
 rak3372:
   category: core
   description: RAK3372 STM32WLE5 LoRaWAN
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak3372/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak3372/rak3372.png
+  lifecycle: released
   mapping:
     3: GND
     4: GND
@@ -4012,6 +4577,7 @@ rak3372:
     3V3_S_control: PA8
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak3372/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/wisblock-core-module-rak3372
   tags:
   - lorawan
   - lora
@@ -4021,12 +4587,28 @@ rak3372:
   - i2c
   - uart
   type: WisCore
+  variants:
+  - band: RU864
+    pid: '113029'
+  - band: IN865
+    pid: '114031'
+  - band: EU868
+    pid: '115012'
+  - band: US915
+    pid: '116032'
+  - band: AU915
+    pid: '117031'
+  - band: KR920
+    pid: '118031'
+  - band: AS923
+    pid: '119031'
 rak3401:
   category: core
   description: RAK3401 nRF52840 BLE Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak3401/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak3401/rak3401.png
+  lifecycle: released
   mapping:
     1: VBAT_NRF
     2: VBAT_SX
@@ -4072,6 +4654,7 @@ rak3401:
     3V3_S_control: P1.02
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak3401/datasheet/schematic.svg
+  store: https://store.rakwireless.com/products/nrf52840-ble-core-module-wisblock
   tags:
   - ble
   - bluetooth
@@ -4081,12 +4664,15 @@ rak3401:
   - i2c
   - uart
   type: WisCore
+  variants:
+  - pid: '110219'
 rak4631:
   category: core
   description: RAK4631 nRF52840 LoRaWAN
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak4631/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak4631/rak4631.png
+  lifecycle: released
   lora_chip: Semtech SX1262
   mapping:
     1: VBAT_NRF
@@ -4133,6 +4719,7 @@ rak4631:
     3V3_S_control: P1.02
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak4631/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/rak4631-lpwan-node
   tags:
   - lorawan
   - lora
@@ -4144,6 +4731,88 @@ rak4631:
   - i2c
   - uart
   type: WisCore
+  variants:
+  - band: EU433
+    option: Arduino
+    pid: '111000'
+  - band: EU433
+    option: RUI3
+    pid: '111001'
+  - band: EU433
+    option: Voice Processing
+    pid: '111002'
+  - band: CN470
+    option: Arduino
+    pid: '112000'
+  - band: CN470
+    option: RUI3
+    pid: '112001'
+  - band: CN470
+    option: Voice Processing
+    pid: '112006'
+  - band: RU864
+    option: Arduino
+    pid: '113002'
+  - band: RU864
+    option: RUI3
+    pid: '113006'
+  - band: RU864
+    option: Voice Processing
+    pid: '113028'
+  - band: IN865
+    option: Arduino
+    pid: '114000'
+  - band: IN865
+    option: RUI3
+    pid: '114008'
+  - band: IN865
+    option: Voice Processing
+    pid: '114030'
+  - band: EU868
+    option: Arduino
+    pid: '115000'
+  - band: EU868
+    option: RUI3
+    pid: '115009'
+  - band: EU868
+    option: Voice Processing
+    pid: '115032'
+  - band: US915
+    option: Arduino
+    pid: '116000'
+  - band: US915
+    option: RUI3
+    pid: '116008'
+  - band: US915
+    option: Voice Processing
+    pid: '116031'
+  - band: AU915
+    option: Arduino
+    pid: '117000'
+  - band: AU915
+    option: RUI3
+    pid: '117008'
+  - band: AU915
+    option: Voice Processing
+    pid: '117030'
+  - band: KR920
+    option: Arduino
+    pid: '118000'
+  - band: KR920
+    option: RUI3
+    pid: '118008'
+  - band: KR920
+    option: Voice Processing
+    pid: '118030'
+  - band: AS923
+    option: Arduino
+    pid: '119000'
+  - band: AS923
+    option: RUI3
+    pid: '119008'
+  - band: AS923
+    option: Voice Processing
+    pid: '119030'
 rak5005-o:
   category: base
   core_socket: WB_CORE_S1
@@ -4152,6 +4821,7 @@ rak5005-o:
   form_factor: normal
   images:
   - https://images.docs.rakwireless.com/wisblock/rak5005-o/rak5005-o.png
+  lifecycle: eol
   naming:
     3V3: 3V3
     3V3_S: 3V3_S
@@ -4190,9 +4860,12 @@ rak5005-o:
       layer: bottom
     SENSOR_D:
       layer: bottom
+  store: https://store.rakwireless.com/products/rak5005-o-base-board
   tags:
   - base-board
   type: WisBase
+  variants:
+  - pid: '110009'
 rak5801:
   category: io
   chip: STMicroelectronics LM2902
@@ -4200,6 +4873,7 @@ rak5801:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak5801/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak5801/rak5801.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -4222,12 +4896,15 @@ rak5801:
   - Power via 3V3 swapping resistors R49 and R50
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak5801/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/rak5801-4-20ma-interface
   tags:
   - 4-20ma
   - analog
   - industrial
   - current-loop
   type: WisIO
+  variants:
+  - pid: '100012'
 rak5802:
   category: communication
   chip: 3PEAK TP8485E
@@ -4235,6 +4912,7 @@ rak5802:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak5802/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak5802/rak5802.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -4251,6 +4929,7 @@ rak5802:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak5802/datasheet/schematic.png
+  store: https://store.rakwireless.com/products/rak5802-rs485-interface
   tags:
   - rs485
   - modbus
@@ -4258,12 +4937,15 @@ rak5802:
   - industrial
   - uart
   type: WisIO
+  variants:
+  - pid: '100003'
 rak5804:
   category: io
   description: RAK5804 IO Extension Module
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak5804/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak5804/rak5804.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -4291,6 +4973,7 @@ rak5804:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak5804/datasheet/schematic-diagram.png
+  store: https://store.rakwireless.com/products/rak5804-wisblock-interface-extension-board
   tags:
   - io-expansion
   - i2c
@@ -4298,6 +4981,8 @@ rak5804:
   - uart
   - gpio
   type: WisIO
+  variants:
+  - pid: '110006'
 rak5811:
   category: io
   chip: STMicroelectronics LM2902
@@ -4305,6 +4990,7 @@ rak5811:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak5811/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak5811/rak5811.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -4320,11 +5006,14 @@ rak5811:
     40: GND
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak5811/datasheet/schematic-diagram.png
+  store: https://store.rakwireless.com/products/rak5811-0-5v-analog-interface
   tags:
   - analog
   - voltage
   - industrial
   type: WisIO
+  variants:
+  - pid: '100014'
 rak5814:
   category: io
   chip: Microchip ATECC608A
@@ -4333,6 +5022,7 @@ rak5814:
   i2c_address: '0x60'
   images:
   - https://images.docs.rakwireless.com/wisblock/rak5814/rak5814.png
+  lifecycle: released
   mapping:
     2: GND
     7: I2C_SCL
@@ -4348,12 +5038,15 @@ rak5814:
   - I2C address can be changed programmatically
   schematics:
   - https://images.docs.rakwireless.com/wisblock/rak5814/datasheet/rak5814_schematic.png
+  store: https://store.rakwireless.com/products/encryption-module-microchip-atecc608a-rak5814
   tags:
   - crypto
   - security
   - encryption
   - i2c
   type: WisSensor
+  variants:
+  - pid: '100186'
 rak5860:
   category: communication
   chip: Quectel BG77
@@ -4361,6 +5054,7 @@ rak5860:
   documentation: https://docs.rakwireless.com/product-categories/wisblock/rak5860/overview/
   images:
   - https://images.docs.rakwireless.com/wisblock/rak5860/rak5860.png
+  lifecycle: released
   mapping:
     1: VBAT
     2: VBAT
@@ -4393,12 +5087,15 @@ rak5860:
   - https://images.docs.rakwireless.com/wisblock/rak5860/datasheet/gnss_antenna.png
   - https://images.docs.rakwireless.com/certification/ce.png
   - https://images.docs.rakwireless.com/certification/fcc.png
+  store: https://store.rakwireless.com/products/rak5860-lte-nb-iot-extension-board
   tags:
   - nb-iot
   - lte
   - cellular
   - uart
   type: WisIO
+  variants:
+  - pid: '110005'
 rak6421:
   category: base
   core_socket: null
@@ -4409,6 +5106,7 @@ rak6421:
   i2c_address: '0x48'
   images:
   - https://images.docs.rakwireless.com/wishat/rak6421/rak6421.png
+  lifecycle: released
   naming:
     3V3: 3V3
     5V: 5V
@@ -4514,8 +5212,11 @@ rak6421:
       12: GPIO23
       14: 3V3
       24: UART0_RX
+  store: https://store.rakwireless.com/products/wisblock-adapter-board-raspberry-pi-rak6421
   tags:
   - raspberry-pi
   - hat
   - adapter
   type: WisBase
+  variants:
+  - pid: '610009'

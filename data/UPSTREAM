@@ -3,6 +3,6 @@
 # value there, not here.
 repo: https://github.com/RAKWireless/wisblock-data.git
 ref: master
-commit: aba09bd3574ada75cfedbb9e736a73b7f0682347
-committed: 2026-12-17T15:03:00+01:00
-subject: Remove the charge line from RAK19012, RAK19013 and RAK19016
+commit: a9d7ba171fd9dc76266757bd814783f013c298b0
+committed: 2026-12-18T11:16:54+01:00
+subject: Add lifecycle, SKUs and store pages, and keep drafts out of dist
