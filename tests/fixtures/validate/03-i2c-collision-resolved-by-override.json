@@ -139,6 +139,7 @@
         "0x70",
         "",
         "0x70",
+        "",
         ""
       ],
       "3V3": [
@@ -149,11 +150,13 @@
         "VDD",
         "",
         "VDD",
+        "",
         ""
       ],
       "3V3_S": [
         "3V3_S",
         "3V3_S",
+        "",
         "",
         "",
         "",
@@ -169,6 +172,7 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "AIN1": [
@@ -179,11 +183,13 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "BOOT0": [
         "BOOT0",
         "BOOT0",
+        "",
         "",
         "",
         "",
@@ -199,6 +205,7 @@
         "GND",
         "",
         "GND",
+        "",
         ""
       ],
       "I2C1_SCL": [
@@ -209,6 +216,7 @@
         "I2C_SCL",
         "",
         "I2C_SCL",
+        "",
         ""
       ],
       "I2C1_SDA": [
@@ -219,12 +227,14 @@
         "I2C_SDA",
         "",
         "I2C_SDA",
+        "",
         ""
       ],
       "I2C2_SCL": [
         "I2C2_SCL",
         "",
         "P0.25",
+        "",
         "",
         "",
         "",
@@ -239,12 +249,14 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "IO1": [
         "IO1",
         "",
         "P0.17",
+        "",
         "",
         "",
         "",
@@ -259,12 +271,14 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "IO3": [
         "IO3",
         "",
         "P0.21",
+        "",
         "",
         "",
         "",
@@ -279,12 +293,14 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "IO5": [
         "IO5",
         "",
         "P0.09",
+        "",
         "",
         "",
         "",
@@ -299,6 +315,7 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "IO7": [
@@ -309,10 +326,12 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "IO8": [
         "IO8",
+        "",
         "",
         "",
         "",
@@ -329,12 +348,14 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "LED2": [
         "LED2",
         "LED2",
         "P1.04",
+        "",
         "",
         "",
         "",
@@ -349,12 +370,14 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "RESET": [
         "RESET",
         "RESET",
         "RESET",
+        "",
         "",
         "",
         "",
@@ -369,12 +392,14 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "SPI_CS": [
         "SPI_CS",
         "",
         "P0.26",
+        "",
         "",
         "",
         "",
@@ -389,12 +414,14 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "SPI_MOSI": [
         "SPI_MOSI",
         "",
         "P0.30",
+        "",
         "",
         "",
         "",
@@ -409,12 +436,14 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "UART0_RX": [
         "UART0_RX",
         "",
         "P0.19",
+        "",
         "",
         "",
         "",
@@ -429,12 +458,14 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "UART1_RX": [
         "UART1_RX",
         "RXD1",
         "P0.15",
+        "",
         "",
         "",
         "",
@@ -449,12 +480,14 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "USB+": [
         "USB+",
         "USB_P",
         "USB+",
+        "",
         "",
         "",
         "",
@@ -469,12 +502,14 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "VBAT": [
         "VBAT",
         "VBAT",
         "VBAT_NRF",
+        "",
         "",
         "",
         "",
@@ -489,6 +524,7 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "VDD": [
@@ -499,11 +535,13 @@
         "",
         "",
         "",
+        "",
         ""
       ],
       "VIN": [
         "VIN",
         "VIN",
+        "",
         "",
         "",
         "",
@@ -520,7 +558,8 @@
       "Sensor Slot A",
       "Sensor Slot B",
       "Sensor Slot C",
-      "Sensor Slot D"
+      "Sensor Slot D",
+      "I2C Header"
     ],
     "slot_module": {
       "BASE": "RAK19007",
@@ -529,7 +568,8 @@
       "SENSOR_A": "RAK1901",
       "SENSOR_B": "EMPTY",
       "SENSOR_C": "RAK1901",
-      "SENSOR_D": "EMPTY"
+      "SENSOR_D": "EMPTY",
+      "HEADER_I2C": "EMPTY"
     },
     "highlighted_functions": [],
     "documentation": [
@@ -538,6 +578,8 @@
       "RAK1901 Temperature and Humidity Sensor: https://docs.rakwireless.com/product-categories/wisblock/rak1901/overview/",
       "RAK1901 Temperature and Humidity Sensor: https://docs.rakwireless.com/product-categories/wisblock/rak1901/overview/"
     ],
-    "notes": []
+    "notes": [
+      "RAK19007: The I2C header (J12) comes without pins. To use it, solder a pin header or the display itself"
+    ]
   }
 }

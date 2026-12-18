@@ -81,6 +81,12 @@ slot_info:
     label: Core Slot
     order: 10
     pins: 40
+  HEADER_I2C:
+    accepts: WisDisplay
+    family: header
+    label: I2C Header
+    order: 200
+    pins: 4
   IO_A:
     accepts: WisIO
     family: io
@@ -177,6 +183,11 @@ slots:
     38: IO6
     39: GND
     40: GND
+  HEADER_I2C:
+    1: VDD
+    2: GND
+    3: I2C1_SCL
+    4: I2C1_SDA
   IO_A:
     1: VBAT
     2: VBAT
